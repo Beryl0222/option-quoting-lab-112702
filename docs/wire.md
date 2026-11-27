@@ -17,3 +17,5 @@ session.json 的 entities 为初始登记资料，events 为按 sequence 送达�
 这些输入可复制并修改为新的独立会话；它们没有预存成交分配、决策结果或业务账目。
 
 alternative.json 是独立会话，改变了一项实际输入事实；不要把两个会话合并成同一业务事件流。
+
+行情与波动率记录的published是对业务可见的时点，observedAt是本地收到时点；quote_cycle没有独立at时使用observedAt评估数据可见性与TTL。样例中报价前已收到相关观测，仍需自行检查价格约束。
