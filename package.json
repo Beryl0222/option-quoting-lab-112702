@@ -7,10 +7,12 @@
     "node": "22.23.4"
   },
   "scripts": {
-    "test": "node --test",
+    "test": "node --test 'test/**/*.test.mjs'",
     "build": "node tools/check.mjs",
     "inspect": "node tools/read-fixture.mjs",
-    "feed": "node tools/feed.mjs"
+    "feed": "node tools/feed.mjs",
+    "replay": "node bin/desk-cli.mjs replay",
+    "report": "node bin/desk-cli.mjs replay fixtures/session.json --out report.json"
   },
   "dependencies": {}
 }
